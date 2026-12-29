@@ -14,6 +14,6 @@ Most of my projects use public data about Chicago, since it's where I live and t
 ## Skills
 
 - SQL (MySQL), Python (pandas, matplotlib)
-- Tableau, Google Sheets
+- Tableau, Google Sheets, Excel
 - Git and GitHub, MySQL Workbench
 - UML, GanttProject
